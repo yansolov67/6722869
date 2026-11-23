@@ -19,3 +19,9 @@
 - [Проверить работу контейнера](/Docker/Nginx4.md)
 
 - [Управление контейнером + запуски: htop, cmatrix, hollywood](/Docker/Nginx5.md)
+
+- [WelcomeToDocker](/WelcomeToDocker.md)
+
+- [LibreDB](/LibreDB.md)
+
+- [ollama](/Docker/ollama.md)

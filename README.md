@@ -14,6 +14,10 @@
 - [LibreDB](/LibreDB.md)
 - [ollama](/Docker/ollama.md)
 
+## Лабораторные работы по docker
+
+- [Docker labs](/Docker/README.md)
+
 Data 12.10.2026
 
 - [Violet Studio — сайт креативной студии](https://github.com/yansolov67/New_site)
