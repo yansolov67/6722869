@@ -10,9 +10,7 @@
 - [Bash](/bash.md)
 - [Git](/Git.md)
 - [Docker](/DockerReminder.md)
-- [WelcomeToDocker](/WelcomeToDocker.md)
-- [LibreDB](/LibreDB.md)
-- [ollama](/Docker/ollama.md)
+
 
 ## Лабораторные работы по docker
 
