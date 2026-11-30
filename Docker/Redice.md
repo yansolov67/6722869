@@ -17,30 +17,47 @@
 ```shell
 docker stop $(docker ps -q)
 ```
+
+![](/img/Redis1.png)
+
 Удалить все остановленные или не запущенные (Exited, Created) учебные контейнеры:
 ```shell
 docker container prune
 ```
+
+![](/img/Redis2.png)
+
 > **Prune** — удаляйте ненужные контейнеры, чтобы не засорять ваш Docker!
 
 Или так удалить все учебные контейнеры (включая запущенные — принудительно):
 ```shell
 docker rm -f $(docker ps -aq)
 ```
+
+![](/img/Redis3.png)
+
 Очистить все ненужные (учебные) тома:
 ```shell
 docker volume prune -a
 ```
+
+![](/img/Redis4.png)
+
 Опционально: можно удалить образы и кеш сборок в Docker
 
 Удаление всех образов
 ```shell
 docker image prune -a
 ```
+
+![](/img/Redis5.png)
+
 Очистить кэш всех сборок:
 ```shell
 docker builder prune -a
 ```
+
+![](/img/Redis6.png)
 
 - [Подробней про управление Docker в шпаргалке](/content/Docker/DockerReminder.md)
 
@@ -51,10 +68,15 @@ docker builder prune -a
 ```shell
 docker run -d --name my-redis -p 6379:6379 redis:alpine
 ```
+
+![](/img/Redis7.png)
+
 Подключиться к **Redis CLI**:
 ```shell
 docker exec -it my-redis redis-cli
 ```
+
+![](/img/Redis8.png)
 
 **Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
 
