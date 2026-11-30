@@ -32,6 +32,6 @@
 
 - [Doom](/Docker/Doom.md)
 
--[HTTP-сервер для раздачи данных](/Docker/HTTPserverFiles.md)
+- [HTTP-сервер для раздачи данных](/Docker/HTTPserverFiles.md)
 
--[База данных Redis](/Docker/Redice.md)
+- [База данных Redis](/Docker/Redice.md)
