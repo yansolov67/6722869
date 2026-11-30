@@ -68,11 +68,16 @@ docker run -d \
   -v $(pwd):/usr/share/nginx/html \
   nginx:alpine
 ```
+
+![](/img/HTTP.png)
+
 4. Проверьте
 ```shell
 curl http://localhost:8082/test.txt
 ```
 [Не обязательно: откройте в браузере адрес: localhost:8082](localhost:8082)
+
+![](/img/HTTP1.png)
 
 **Результат оформить в виде отдельного `README.md` со скриншотами результатов ваших действий и прислать ссылку преподавателю.**
 
