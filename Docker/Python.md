@@ -27,7 +27,7 @@ docker run --rm -v "$(pwd)":/app python:alpine python /app/script.py
 ![screen](/img/python.png)
 ![screen](/img/python1.png)
 
-- [Script](/Docker/script.py)
+- [Script](/Docker/Python.md)
 
 или в **PowerShell**
 ```shell
