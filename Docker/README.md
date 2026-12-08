@@ -42,4 +42,12 @@
 
 - [Jira](/Docker/Jira.md)
 
--[Portainer](/Docker/Portainer.md)
+- [Portainer](/Docker/Portainer.md)
+
+- [MySQL](/Docker/MySQL.md)
+
+- [speedtest](/Docker/speedtest.md)
+
+- [file-server](/Docker/file-server.md)
+
+-[cAdvisor](/Docker/cAdvisor.md)
