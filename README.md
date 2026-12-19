@@ -18,7 +18,7 @@
 
 ## Dockerfile
 
-- [Dockerfile](/Docker/Dockerfile/README.md)
+- [Dockerfile](/Docker/Dockerfile/)
 
 Data 12.10.2026
 
