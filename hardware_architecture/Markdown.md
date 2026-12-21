@@ -27,72 +27,14 @@
 
 ### Решение
 
-using System;
+Это утверждение неверно.
 
-namespace LogicStatementApp
-{
-    class Program
-    {
-        static void Main(string[] args)
-        {
-            Console.WriteLine("Проверка логического утверждения:");
-            Console.WriteLine("Если прямая l перпендикулярна прямым a и b в плоскости pi,");
-            Console.WriteLine("и неперпендикулярна прямой c в этой же плоскости, то a || b.");
-            Console.WriteLine(new string('-', 60));
+пусть прямые a и b параллельны. Прямая a пересекает плоскость , а прямая \(b\) параллельна этой плоскости и не имеет с ней общих точек.
 
-            // Ввод значений простых высказываний
-            bool A = ReadBool("A: прямая l перпендикулярна прямой a? (true/false): ");
-            bool B = ReadBool("B: прямая l перпендикулярна прямой b? (true/false): ");
-            bool C = ReadBool("C: прямые a и b лежат в плоскости pi? (true/false): ");
-            
-            // D: прямая l НЕ перпендикулярна прямой c
-            bool isPerpendicularToC = ReadBool("Прямая l перпендикулярна прямой c? (true/false): ");
-            bool D = !isPerpendicularToC; 
-
-            bool E = ReadBool("E: прямая c лежит в плоскости pi? (true/false): ");
-            bool F = ReadBool("F: прямые a и b параллельны? (true/false): ");
-
-            // Логическая формула: ((A && B) && C) && (D && E) -> F
-            // Импликация P -> Q эквивалентна (!P || Q)
-            bool premise = ((A && B) && C) && (D && E);
-            bool result = !premise || F;
-
-            Console.WriteLine(new string('-', 60));
-            Console.WriteLine($"Условие (посылка) истинно: {premise}");
-            Console.WriteLine($"Заключение (F) истинно: {F}");
-            Console.WriteLine($"Вся импликация истинна: {result}");
-
-            if (premise && !F)
-            {
-                Console.WriteLine("\n!!! НАЙДЕН КОНТРПРИМЕР: Посылка истинна, а заключение ложно !!!");
-            }
-            else
-            {
-                Console.WriteLine("\nУтверждение не опровергнуто введёнными значениями.");
-            }
-        }
-
-        // Вспомогательный метод для безопасного ввода булевых значений
-        static bool ReadBool(string message)
-        {
-            while (true)
-            {
-                Console.Write(message);
-                string input = Console.ReadLine()?.Trim().ToLower();
-
-                if (input == "true" || input == "1" || input == "да" || input == "д")
-                    return true;
-                
-                if (input == "false" || input == "0" || input == "нет" || input == "н")
-                    return false;
-
-                Console.WriteLine("Введите 'true' или 'false'. Попробуйте снова.");
-            }
-        }
-    }
-}
+Следовательно, одна прямая может пересекать плоскость, а другая параллельная ей прямая — не пересекать её.
 
 **Ответ: утверждение неверно.**
+
 3. Логическое выражение. Таблица истинности
 Условие:
 
